@@ -1,0 +1,4 @@
+interface:
+  display_name: "Building User Model"
+  short_description: "Maintain an evidence-based user working model."
+  default_prompt: "Update the user model from explicit preferences and repeated behavior."

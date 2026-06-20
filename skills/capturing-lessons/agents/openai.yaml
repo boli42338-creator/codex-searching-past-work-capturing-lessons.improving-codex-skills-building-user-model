@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capturing Lessons"
+  short_description: "Turn completed work into durable Codex memory."
+  default_prompt: "Capture reusable lessons from this completed Codex task."

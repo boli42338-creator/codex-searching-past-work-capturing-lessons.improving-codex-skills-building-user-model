@@ -1,0 +1,4 @@
+interface:
+  display_name: "Searching Past Work"
+  short_description: "Search Codex memories before relying on recall."
+  default_prompt: "Search my prior Codex work for relevant evidence before answering."

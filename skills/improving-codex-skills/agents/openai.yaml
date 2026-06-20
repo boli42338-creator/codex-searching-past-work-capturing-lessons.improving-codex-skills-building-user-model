@@ -1,0 +1,4 @@
+interface:
+  display_name: "Improving Codex Skills"
+  short_description: "Improve Codex skills from repeated task evidence."
+  default_prompt: "Review recent work and suggest safe Codex skill improvements."
